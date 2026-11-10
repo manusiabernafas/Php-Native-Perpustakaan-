@@ -1,0 +1,5 @@
+# Sampul buku hanya gambar; skrip apa pun di folder ini tidak boleh dijalankan
+<FilesMatch "\.(?i:php|phtml|phar|php\d)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
